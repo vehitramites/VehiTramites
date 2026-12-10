@@ -583,6 +583,67 @@ div#carousel1 {
     }
 }
 
+/* Datos de la empresa + QR arriba del carrusel de clientes */
+.company-info-section {
+    background-color: #ffffff;
+    padding: 3rem 1rem 1rem;
+}
+
+.company-info {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.company-contacts {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.company-contacts img {
+    height: 5rem;
+    margin-bottom: 0.5rem;
+}
+
+.company-contacts p {
+    font-family: ErasMediumITC, sans-serif;
+    font-size: 16px;
+    line-height: 1.4;
+    color: #333333;
+    margin: 0;
+}
+
+.company-contacts a {
+    color: #227994;
+}
+
+.company-qr img {
+    width: 170px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+@media screen and (max-width: 576px) {
+    .company-info {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .company-contacts {
+        align-items: center;
+    }
+
+    .company-qr img {
+        width: 150px;
+    }
+}
+
 @font-face {
     font-family: 'ErasMediumITC';
     src: 
