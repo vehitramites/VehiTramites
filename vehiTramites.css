@@ -591,10 +591,10 @@ div#carousel1 {
 
 .company-info {
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    gap: 2rem;
+    gap: 4rem;
     max-width: 1100px;
     margin: 0 auto;
 }
